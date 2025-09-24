@@ -13,3 +13,9 @@ Locale is a set of simple functions that help you with locales within a typescri
 ## Adding new languages
 - Go to settings.ts
 - Add new locale under locales
+
+## How to use
+Locale follows i18n basic useage in how to write out text strings:
+- ```import {t} from "../locale";```in your component.
+- ```{t("prompt.wipe_data.erase")} ``` where you want your text.
+
